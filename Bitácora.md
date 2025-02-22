@@ -26,5 +26,8 @@
   * Presenta una definición más general de los espacios latentes que se podría mencionar.
   * Desarrollo bastante detallado de las matemáticas en las que se apoyan los VAEs
 
+* Lectura de _An Introduction to Convolutional Neural Networks_ (https://arxiv.org/abs/1511.08458):
+  * 
+
 
   
