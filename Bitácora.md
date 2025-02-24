@@ -1,3 +1,24 @@
+# 24 de febrero de 2025
+
+* Lectura de _Implementing Variational Autoencoders from scratch_ (https://medium.com/@sofeikov/implementing-variational-autoencoders-from-scratch-533782d8eb95):
+  * Escrito en torch
+  * Puede server como punto de partida para el código
+
+* Lectura de _Implementing Conditional Variational Autoencoders from scratch_ (https://medium.com/@sofeikov/implementing-conditional-variational-auto-encoders-cvae-from-scratch-29fcbb8cb08f):
+  * Escrito en torch
+  * Puede server como punto de partida para el código
+
+* Lectura de _Variational AutoEncoders (VAE) with PyTorch_
+
+  * The [manifold hypothesis](https://deepai.org/machine-learning-glossary-and-terms/manifold-hypothesis) states that real-world high-dimensional data actually consists of low-dimensional data that is embedded in the high-dimensional space. This means that, while the actual data itself might have hundreds of dimensions, the underlying structure of the data can be sufficiently described using only a few dimensions.
+
+* Lectura de las bases de Pytorch (https://pytorch.org/tutorials/beginner/basics/intro.html)
+
+* Investigación sobre cómo importar los datasets de NSynth sin descargarlos localmente (ocupan mucho espacio)
+
+* Posible uso de AWS SageMaker para entrenamiento rápido
+
+
 # 22 de febrero de 2025
 
 * Creación del resumen de actividad del TFG
@@ -26,8 +47,7 @@
   * Presenta una definición más general de los espacios latentes que se podría mencionar.
   * Desarrollo bastante detallado de las matemáticas en las que se apoyan los VAEs
 
-* Lectura de _An Introduction to Convolutional Neural Networks_ (https://arxiv.org/abs/1511.08458):
-  * 
+* Lectura de _An Introduction to Convolutional Neural Networks_ (https://arxiv.org/abs/1511.08458)
 
 
   
