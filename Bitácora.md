@@ -1,3 +1,7 @@
+# 25 de febrero de 2025
+
+* Implementación del la clase del dataset, heredando de la clase `Dataset` de `Pytorch`
+
 # 24 de febrero de 2025
 
 * Lectura de _Implementing Variational Autoencoders from scratch_ (https://medium.com/@sofeikov/implementing-variational-autoencoders-from-scratch-533782d8eb95):
