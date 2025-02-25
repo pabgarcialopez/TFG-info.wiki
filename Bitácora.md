@@ -1,6 +1,6 @@
 # 25 de febrero de 2025
 
-* Implementación del la clase del dataset, heredando de la clase `Dataset` de `Pytorch`
+* Implementación de la clase del dataset (`Nsynth`), heredando de la clase `Dataset` de `Pytorch`
 
 # 24 de febrero de 2025
 
