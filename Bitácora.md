@@ -7,7 +7,7 @@
   * Uso de `MelSpectogram` como transformación de los archivos `.wav`.
 * Usando `torchaudio.info()`, podemos ver que nuestros samples son de la siguiente manera:
   * `AudioMetaData(sample_rate=16000, num_frames=64000, num_channels=1, bits_per_sample=16, encoding=PCM_S)`
-* Primera visualización de la forma de onda (_waveform_) de un archivo de audio `.wav` y su Mel-Espectograma:
+* Primera visualización de la forma de onda (_waveform_) de un archivo de audio `.wav` y su Mel-Espectograma (la visualización se puede reproducir en el notebook `00_audio_visuals.ipynb`):
 
 ![original_waveform](https://github.com/user-attachments/assets/279a9f3b-8217-4d31-9242-365630287086)
 ![mel-spectogram](https://github.com/user-attachments/assets/b0252358-fd72-4542-b937-ff3d90416340)
