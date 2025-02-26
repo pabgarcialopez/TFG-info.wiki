@@ -1,10 +1,12 @@
 # 26 de febrero de 2025
 
-* Limpiado del dataset (training, validation y testing), que ha consistido en transformar los .gz en .zip esencialmente
+* Limpiado del dataset (training, validation y testing), que ha consistido en transformar los .gz en .zip y en asegurarme de que todos los samples contenían las mismas características (duración, número de canales, sample rate, ...).
 * Correcciones en la implementación de la clase `Nsynth`:
   * Ahora los datasets se abren como zips (ocupan mucho menos que como carpetas)
   * Para la metadata recogida de un dataset, se transforman algunas de las _features_ de tipo `string` a enteros de forma que la clase `DataLoader` no tenga problemas en realizar _stacking_ entre samples para formar los _batches_. Esto es realizado con la función `process_data` alojada en `utils.py`.
   * Uso de `MelSpectogram` como transformación de los archivos `.wav`.
+* Usando `torchaudio.info()`, podemos ver que nuestros samples son de la siguiente manera:
+  * `AudioMetaData(sample_rate=16000, num_frames=64000, num_channels=1, bits_per_sample=16, encoding=PCM_S)`
 
 # 25 de febrero de 2025
 
