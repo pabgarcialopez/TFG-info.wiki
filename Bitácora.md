@@ -1,3 +1,11 @@
+# 26 de febrero de 2025
+
+* Limpiado del dataset (training, validation y testing), que ha consistido en transformar los .gz en .zip esencialmente
+* Correcciones en la implementación de la clase `Nsynth`:
+  * Ahora los datasets se abren como zips (ocupan mucho menos que como carpetas)
+  * Para la metadata recogida de un dataset, se transforman algunas de las _features_ de tipo `string` a enteros de forma que la clase `DataLoader` no tenga problemas en realizar _stacking_ entre samples para formar los _batches_. Esto es realizado con la función `process_data` alojada en `utils.py`.
+  * Uso de `MelSpectogram` como transformación de los archivos `.wav`.
+
 # 25 de febrero de 2025
 
 * Implementación de la clase del dataset (`Nsynth`), heredando de la clase `Dataset` de `Pytorch`
