@@ -7,6 +7,16 @@
   * Uso de `MelSpectogram` como transformación de los archivos `.wav`.
 * Usando `torchaudio.info()`, podemos ver que nuestros samples son de la siguiente manera:
   * `AudioMetaData(sample_rate=16000, num_frames=64000, num_channels=1, bits_per_sample=16, encoding=PCM_S)`
+* Primera visualización de la forma de onda (_waveform_) de un archivo de audio `.wav` y su Mel-Espectograma:
+
+![original_waveform](https://github.com/user-attachments/assets/279a9f3b-8217-4d31-9242-365630287086)
+![mel-spectogram](https://github.com/user-attachments/assets/b0252358-fd72-4542-b937-ff3d90416340)
+
+* Medidos tiempos de carga y procesamiento por parte de la clase `NSynth` de los dataset de testing, validation y training:
+  * Testing (~500MB): `__init__ took 0.1022 seconds to complete.`
+  * Validation (~1GB): `__init__ took 0.2339 seconds to complete.`
+  * Training (~23GB): `__init__ took 5.6390 seconds to complete.`
+
 
 # 25 de febrero de 2025
 
