@@ -46,7 +46,7 @@
   * Escrito en torch
   * Puede server como punto de partida para el código
 
-* Lectura de _Variational AutoEncoders (VAE) with PyTorch_
+* Lectura de _[Variational AutoEncoders (VAE) with PyTorch](https://avandekleut.github.io/vae/)_
 
   * The [manifold hypothesis](https://deepai.org/machine-learning-glossary-and-terms/manifold-hypothesis) states that real-world high-dimensional data actually consists of low-dimensional data that is embedded in the high-dimensional space. This means that, while the actual data itself might have hundreds of dimensions, the underlying structure of the data can be sufficiently described using only a few dimensions.
 
