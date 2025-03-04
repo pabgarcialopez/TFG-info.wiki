@@ -1,3 +1,8 @@
+# 4 de marzo de 2025
+
+* Lectura de _[Introduction to Variational Autoencoders (VAEs) in AI Music Generation
+](https://yuehan-z.medium.com/introduction-to-vaes-in-ai-music-generation-d8e0cfc2245b)_
+
 # 3 de marzo de 2025
 
 * Lectura de _[The History of Artificial Intelligence in Music](https://www.researchgate.net/profile/Selin-Oezdemir-18/publication/388174824_IV_International_Music_and_Fine_Arts_Education_Symposium_BookMUZIK_ve_GUZEL_SANATLAR_EGITIMI/links/678cf6621ec9f9589f4f99a8/IV-International-Music-and-Fine-Arts-Education-Symposium-Book-MUeZIK-ve-GUeZEL-SANATLAR-EGITIMI.pdf#page=35)_:
