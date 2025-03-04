@@ -1,7 +1,8 @@
 # 4 de marzo de 2025
 
-* Lectura de _[Introduction to Variational Autoencoders (VAEs) in AI Music Generation
-](https://yuehan-z.medium.com/introduction-to-vaes-in-ai-music-generation-d8e0cfc2245b)_
+* Lectura de _[Introduction to Variational Autoencoders (VAEs) in AI Music Generation](https://yuehan-z.medium.com/introduction-to-vaes-in-ai-music-generation-d8e0cfc2245b)_
+
+* Lectura de _[Convolutional Neural Networks: A Comprehensive Guide](https://medium.com/thedeephub/convolutional-neural-networks-a-comprehensive-guide-5cc0b5eae175#6caf)_
 
 # 3 de marzo de 2025
 
