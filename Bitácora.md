@@ -1,3 +1,32 @@
+# 10 de marzo de 2025
+
+Implementación de la clase `Autoencoder`, que servirá de base tanto para los posteriores `VAE` y `CVAE`.
+
+* He hecho un test para ver que aplicar el encoder a un sample del dataset, y acto seguido aplicar el decoder a este, debería devolver las dimensiones de entrada. Al principio, debido a la anchura no múltiplo de 2 del Mel-Espectograma (126) (tamaño del espectograma: `[num_channels, height, width] = [1, 64, 126]`), las tres capas convolucionales del encoder devolvían un output para la anchura de 15. La fórmula del output de una capa convolucional es:
+
+$$
+O = 1 + \big\lfloor{\frac{I + 2P - K}{S}}\big\rfloor
+$$
+
+donde:
+
+  * $I$ es el tamaño de entrada (en nuestro caso $126$)
+  * $P$ es el padding aplicado en la convolución
+  * $K$ es el tamaño del kernel (tamaño $K \times K$)
+  * $S$ es el stride del kernel
+
+Aplicando esta fórmula con mis parámetros (distintos para la capa de convolución y para la de _pooling_), se llegaba a una anchura de 15, y surgían problemas al intentar reestablecerla a 128 en el decoder.
+
+Sin embargo, estableciendo una anchura de 128 en vez de 126 (cambiando `hop_length` de 512 a un valor en el intervalo $[501, 503]$), ya se obtiene de vuelta el tamaño de entrada del tensor.
+
+Además, una nota importante en la definición del encoder y decoder, es que tenemos dos opciones en cuanto a la reducción de dimensionalidad en el encoder:
+
+1. Usar un kernel 3x3 con stride = 1 = padding y posteriormente avgPooling o maxPooling con un kernel 2x2, stride = 2 y padding = 0 para realizar la reducción de dimensión. En este caso, el decoder necesita reconstruir con bloques deconvolucionales que usen los parámetros del pooling, es decir: kernel 2x2, stride = 2 y padding = 0.
+ 
+2. Usar un kernel 3x3 con stride = 2, padding = 1 y sin pooling, de manera que el decoder use directamente estos parámetros para la reconstrucción. 
+
+[Este recurso](https://medium.com/@girishajmera/beyond-max-pooling-adopting-strided-convolutions-for-enhanced-anomaly-detection-064ae7985aac#:~:text=Max%20Pooling%20only%20propagates%20the,information%20about%20the%20surrounding%20pixels.) habla de cómo algún experimento ha observado que la primera opción ha dado mejores resultados que la segunda. Por ello, escojo la primera a priori.
+
 # 4 de marzo de 2025
 
 * Lectura de _[Introduction to Variational Autoencoders (VAEs) in AI Music Generation](https://yuehan-z.medium.com/introduction-to-vaes-in-ai-music-generation-d8e0cfc2245b)_
