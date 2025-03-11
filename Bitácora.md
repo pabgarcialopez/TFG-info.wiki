@@ -4,7 +4,7 @@
 
 * Implementación del VAE en `models.py`
 
-* TODO: subir training.zip a `Gradient` y testear el tiempo de training
+* `TODO`: subir training.zip a `Gradient` y testear el tiempo de training
 
 # 10 de marzo de 2025
 
