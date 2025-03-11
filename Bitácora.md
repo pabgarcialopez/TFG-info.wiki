@@ -2,6 +2,10 @@
 
 * Migración a la plataforma [Paperspace (Gradient)](https://www.paperspace.com/artificial-intelligence) para poder entrenar con tiempos factibles
 
+* Implementación del VAE en `models.py`
+
+* TODO: subir training.zip a `Gradient` y testear el tiempo de training
+
 # 10 de marzo de 2025
 
 Implementación de la clase `Autoencoder`, que servirá de base tanto para los posteriores `VAE` y `CVAE`.
