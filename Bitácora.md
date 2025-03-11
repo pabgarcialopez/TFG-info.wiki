@@ -1,3 +1,7 @@
+# 11 de marzo de 2025
+
+* Migración a la plataforma [Paperspace (Gradient)](https://www.paperspace.com/artificial-intelligence) para poder entrenar con tiempos factibles
+
 # 10 de marzo de 2025
 
 Implementación de la clase `Autoencoder`, que servirá de base tanto para los posteriores `VAE` y `CVAE`.
