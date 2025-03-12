@@ -5,7 +5,7 @@
 * Para comenzar a escribir la sección 2 (State of the Art) de la memoria, he leído [A Brief History of Algorithmic Composition
 ](https://ccrma.stanford.edu/~blackrse/algorithm.html).
   * Griegos, Mozart
-  * Diferentes paradigmas de composición musical
+  * Diferentes paradigmas de composición musical (Rule-Based, Stochastic and AI-driven)
 
 
 # 11 de marzo de 2025
