@@ -1,3 +1,11 @@
+# 12 de marzo de 2025
+
+* Tras varios intentos, no he podido subir de ninguna manera el archivo `training.zip` a `Gradient`, dado que se produce un error desconocido. Seguramente se deba al gran tamaño del archivo (23 GB), y me planteo truncar el dataset, aunque esto no es trivial.
+
+* Para comenzar a escribir la sección 2 (State of the Art) de la memoria, he leído [A Brief History of Algorithmic Composition
+](https://ccrma.stanford.edu/~blackrse/algorithm.html)
+
+
 # 11 de marzo de 2025
 
 * Migración a la plataforma [Paperspace (Gradient)](https://www.paperspace.com/artificial-intelligence) para poder entrenar con tiempos factibles
