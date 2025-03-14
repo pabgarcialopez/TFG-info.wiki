@@ -1,3 +1,10 @@
+# 14 de marzo de 2025
+
+* Entrenamiento por fin factible con la máquina prestada por la UCM
+* Tras varias configuraciones de los parámetros de entrenamiento (función de pérdida, learning rate, número de epochs, filters, dimensión latente, tamaño del subconjunto de training y características del MelSpectogram), no he conseguido una reconstrucción decente de los audios a través del Autoencoder.
+* Buscando una función de pérdida factible para el entrenamiento, me he encontrado con este recurso, que tiene bastantes similitudes con el modelo que yo quiero construir (mismo dataset, uso de encoder/decoder), aunque también presenta algunas diferencias como el hecho de que ellos usan un LSTM previo al decoder. La fuente es [esta](https://scontent-mad1-1.xx.fbcdn.net/v/t39.8562-6/240834622_997590737739307_5513666903256671510_n.pdf?_nc_cat=101&ccb=1-7&_nc_sid=e280be&_nc_ohc=gE-m4v02trgQ7kNvgEEnfJv&_nc_oc=AdjfY0ccEm2NQKlQIbZgIUiaL7DZCuntD_wnIu1dZraXRPQ_wqDDNXzBp26G8U6d-aY&_nc_zt=14&_nc_ht=scontent-mad1-1.xx&_nc_gid=AcllDCfszFKErumdn8MAZ_D&oh=00_AYH3AXBxRfe4wxmZSLTCVkU8su_YKue6xuCfcuGKLiLmPw&oe=67DA19FB).
+
+
 # 12 de marzo de 2025
 
 * Tras varios intentos, no he podido subir de ninguna manera el archivo `training.zip` a `Gradient`, dado que se produce un error desconocido. Seguramente se deba al gran tamaño del archivo (23 GB), y me planteo truncar el dataset, aunque esto no es trivial.
