@@ -2,6 +2,12 @@
 
 * Estoy intentando introducir normalización para mejorar los resultados. Ayer, 17 de marzo, conseguí que la pérdida bajase de 2000 a poco más de 100, pero sigue sin ser suficiente (los resultados siguen siendo bastante malos), aunque es verdad que solo estoy entrenando con 1000 ejemplos.
 
+* He mejorado considerablemente la minimización de la pérdida. Debería normalizarla para ver de qué pérdida estamos hablando realmente.
+
+* Ahora loggeo los resultados de entrenamiento con sus configuraciones para poder compararlas cómodamente.
+
+* Creo que el principal problema está en encontrar los parámetros óptimos del MelSpectogram
+
 # 17 de marzo de 2025
 
 * Me he peleado con el `Decoder` para que traiga de vuelta las dimensiones correctas. Para ello he tenido que ajustar el `output_padding` dinámicamente en cada capa convolucional traspuesta del `Decoder`. Ahora parece que ya no hay size mismatches.
