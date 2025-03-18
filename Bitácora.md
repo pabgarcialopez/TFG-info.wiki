@@ -1,3 +1,11 @@
+# 18 de marzo de 2025
+
+* Estoy intentando introducir normalización para mejorar los resultados. Ayer, 17 de marzo, conseguí que la pérdida bajase de 2000 a poco más de 100, pero sigue sin ser suficiente (los resultados siguen siendo bastante malos), aunque es verdad que solo estoy entrenando con 1000 ejemplos.
+
+# 17 de marzo de 2025
+
+* Me he peleado con el `Decoder` para que traiga de vuelta las dimensiones correctas. Para ello he tenido que ajustar el `output_padding` dinámicamente en cada capa convolucional traspuesta del `Decoder`. Ahora parece que ya no hay size mismatches.
+
 # 14 de marzo de 2025
 
 * Entrenamiento por fin factible con la máquina prestada por la UCM
