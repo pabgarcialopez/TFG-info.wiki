@@ -1,3 +1,14 @@
+# 19 de marzo de 2025
+
+A hablar en la reunión del 20 de marzo:
+
+  * Incertidumbre de cuáles son los mejores parámetros (ya lo comenté en algún email). He estado probando bastantes configuraciones, con el mínimo error obtenido siendo alrededor de 4 (usando `MSELoss`).
+  * La elección de función de pérdida me pierde un poco. Principalmente he usado MSELoss pero esta no está normalizada. He probado tb `NormalizedRootMeanSquaredError` con `normalization = 'mean', 'std', 'l2`'. 'mean' me da `loss = -inf`. `l2` provee valores muy bajos de pérdida.
+
+<img width="427" alt="Screenshot 2025-03-19 at 09 36 45" src="https://github.com/user-attachments/assets/b20eab8e-07da-46d0-92db-bb604d2e3ffe" />
+
+  * Creo que el principal bottleneck de la arquitectura en términos de precisión es la transformación de waveform a mel-spectograma. Simplemente transformando una señal en su mel-spectograma y trayéndola de vuelta se pierde en general bastante calidad.
+
 # 18 de marzo de 2025
 
 * Estoy intentando introducir normalización para mejorar los resultados. Ayer, 17 de marzo, conseguí que la pérdida bajase de 2000 a poco más de 100, pero sigue sin ser suficiente (los resultados siguen siendo bastante malos), aunque es verdad que solo estoy entrenando con 1000 ejemplos.
