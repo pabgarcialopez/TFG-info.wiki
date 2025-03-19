@@ -11,6 +11,8 @@ A hablar en la reunión del 20 de marzo:
 
   * Parte de la información que aprendo viene de blogs (Medium) o páginas web, y no artículos científicos. ¿Importa mucho? ¿Se citan las webs y ya está?
 
+  * He intentado probar pooling en vez de solo `stride=2` pero no he conseguido que vayan bien los tamaños (hay una diferencia en la anchura 248 vs 251 que probablemente se deba al output_padding).
+
 # 18 de marzo de 2025
 
 * Estoy intentando introducir normalización para mejorar los resultados. Ayer, 17 de marzo, conseguí que la pérdida bajase de 2000 a poco más de 100, pero sigue sin ser suficiente (los resultados siguen siendo bastante malos), aunque es verdad que solo estoy entrenando con 1000 ejemplos.
