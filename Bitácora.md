@@ -9,6 +9,8 @@ A hablar en la reunión del 20 de marzo:
 
   * Creo que el principal bottleneck de la arquitectura en términos de precisión es la transformación de waveform a mel-spectograma. Simplemente transformando una señal en su mel-spectograma y trayéndola de vuelta se pierde en general bastante calidad.
 
+  * Parte de la información que aprendo viene de blogs (Medium) o páginas web, y no artículos científicos. ¿Importa mucho? ¿Se citan las webs y ya está?
+
 # 18 de marzo de 2025
 
 * Estoy intentando introducir normalización para mejorar los resultados. Ayer, 17 de marzo, conseguí que la pérdida bajase de 2000 a poco más de 100, pero sigue sin ser suficiente (los resultados siguen siendo bastante malos), aunque es verdad que solo estoy entrenando con 1000 ejemplos.
