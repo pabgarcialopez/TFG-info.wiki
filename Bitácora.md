@@ -1,3 +1,11 @@
+# 20 de marzo de 2025
+
+  * Mirar normalizaciones de datos. Tal vez no hagan falta normalizaciones (ver la cota de losd atos de entrada y así puedo interpretar la pérdida que me sale de 4 por ejemplo).
+
+  * hop_length - Phasing
+
+  * Pooling?
+
 # 19 de marzo de 2025
 
 A hablar en la reunión del 20 de marzo:
