@@ -1,3 +1,9 @@
+# 31 de marzo de 2025
+
+  * He estado experimentando bastante:
+    * Ahora en vez del MelSpectograma uso simplemente la STFT. Obteniendo la mangitud y la fase del audio se puede reconstruir a la perfección, pero esto teniendo problemas con el entrenamiento. Primero, no es fácil hacer que el decoder traiga de vuelta la dimensión esperada. Segundo, el entrenamiento lleva más tiempo que antes (alrededor de 5 mins por epoch, 50 epochs en total).
+
+
 # 20 de marzo de 2025
 
   * Mirar normalizaciones de datos. Tal vez no hagan falta normalizaciones (ver la cota de losd atos de entrada y así puedo interpretar la pérdida que me sale de 4 por ejemplo).
