@@ -1,3 +1,9 @@
+# 9 de abril de 2025
+
+<img width="791" alt="Screenshot 2025-04-09 at 19 56 46" src="https://github.com/user-attachments/assets/d227218d-b2d1-4081-8677-266a6671065f" />
+
+<img width="616" alt="Screenshot 2025-04-09 at 19 57 03" src="https://github.com/user-attachments/assets/fc1f41e7-825a-4fac-b5ab-f974faab2d96" />
+
 # 2 de abril de 2025
 
   * He comenzado la implementación y entrenamiento del VAE. Por ahora, los resultados no son muy buenos ya que no se obtienen samples buenos y representativos, tanto de la distribución a posteriori como a priori.
