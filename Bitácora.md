@@ -1,3 +1,7 @@
+# 16 de abril de 2025
+
+  * Lectura de [este artículo](https://towardsdatascience.com/conditional-variational-autoencoders-with-learnable-conditional-embeddings-e22ee5359a2a/) sobre un CVAE con el MINST dataset. Sirve como modelo conceptual.
+
 # 9 de abril de 2025
 
 <img width="791" alt="Screenshot 2025-04-09 at 19 56 46" src="https://github.com/user-attachments/assets/d227218d-b2d1-4081-8677-266a6671065f" />
